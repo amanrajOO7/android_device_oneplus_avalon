@@ -10,5 +10,9 @@ ro.surface_flinger.set_display_power_timer_ms=1000
 ro.surface_flinger.set_idle_timer_ms=1000
 ro.surface_flinger.set_touch_timer_ms=200
 
+# OPlus Camera
+ro.vendor.oplus.market.enname=OnePlus Nord 4
+ro.vendor.oplus.market.name=OnePlus Nord 4
+
 # USB
 vendor.usb.product_string=OnePlus Nord 4
