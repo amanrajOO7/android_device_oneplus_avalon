@@ -100,9 +100,12 @@ blob_fixups: blob_fixups_user_type = {
         r'(service vendor\.camera-provider .*?\n)',
         r'\1    setenv JE_MALLOC_ZERO_FILLING 1\n'),
     (
+        'odm/lib64/camera/components/com.oplus.node.mvgsat.so',
         'odm/lib64/camera/components/com.oplus.node.sstabphoto.so',
         'odm/lib64/hw/camera.oemlayer.so',
+        'odm/lib64/libmvgcommon.so',
         'odm/lib64/libsharebuffer_impl.so',
+        'vendor/lib64/camera/components/com.qti.node.dewarp.so',
     ): blob_fixup()
         .replace_needed('libui.so', 'libui-stock.so'),
     'vendor/lib64/libui-stock.so': blob_fixup()
