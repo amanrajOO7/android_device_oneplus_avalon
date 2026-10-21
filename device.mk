@@ -33,6 +33,11 @@ PRODUCT_COPY_FILES += \
 $(call soong_config_set_bool,qtidisplay,legacy_cwb_config,true)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 
+PRODUCT_PACKAGES += \
+    android.frameworks.cameraservice.common-V1-ndk.vendor \
+    android.frameworks.cameraservice.device-V3-ndk.vendor \
+    android.frameworks.cameraservice.service-V3-ndk.vendor
+
 # IR
 $(call inherit-product-if-exists, vendor/oneplus/ir/ir.mk)
 
