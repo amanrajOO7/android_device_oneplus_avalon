@@ -1,6 +1,9 @@
 # Bluetooth
 bluetooth.device.default_name=OnePlus Nord 4
 
+# Display
+vendor.display.aspect_ratio_threshold=1
+
 # Graphics
 debug.sf.auto_latch_unsignaled=1
 
