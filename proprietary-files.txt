@@ -222,6 +222,7 @@ vendor/lib64/libcommonchiutils.so
 
 # Camera (Oplus)
 odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service
+odm/etc/init/init.camera_process.rc
 odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc
 odm/etc/vintf/manifest/manifest_oplus_camera_rfi.xml
 odm/etc/vintf/manifest/manifest_oplus_cammidasservice_aidl.xml
@@ -271,6 +272,7 @@ odm/lib64/libPlatformValidatorShared.so
 odm/lib64/libPolarrRender.so
 odm/lib64/libPreviewDecisionOld.so
 odm/lib64/libRedeyeReduce.so
+odm/lib64/libssd_det.so
 odm/lib64/libSuperRaw.so
 odm/lib64/libSuperTextWrapper.so
 odm/lib64/libUpScale.so
