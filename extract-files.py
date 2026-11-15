@@ -103,6 +103,7 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib64/camera/components/com.oplus.node.mvgsat.so',
         'odm/lib64/camera/components/com.oplus.node.sstabphoto.so',
         'odm/lib64/hw/camera.oemlayer.so',
+        'odm/lib64/libEIS.so',
         'odm/lib64/libmvgcommon.so',
         'odm/lib64/libsharebuffer_impl.so',
         'vendor/lib64/camera/components/com.qti.node.dewarp.so',
