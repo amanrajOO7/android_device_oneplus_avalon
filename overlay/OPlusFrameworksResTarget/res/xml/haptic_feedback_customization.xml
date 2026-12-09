@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<haptic-feedback-constants>
+    <!-- GESTURE_THRESHOLD_ACTIVATE: the click when a back swipe reaches the threshold. -->
+    <constant id="23">
+        <vibration-effect>
+            <predefined-effect name="heavy_click" />
+        </vibration-effect>
+    </constant>
+</haptic-feedback-constants>
